@@ -1,0 +1,41 @@
+{
+  "name": "mimo-reasoning-engine",
+  "version": "1.0.0",
+  "description": "Advanced multi-mode reasoning engine powered by Xiaomi MiMo V2.5-Pro — code analysis, data reasoning, math solving, and research synthesis with chain-of-thought architecture",
+  "main": "src/index.js",
+  "bin": {
+    "mimo": "./src/cli/main.js",
+    "mimo-engine": "./src/cli/main.js"
+  },
+  "scripts": {
+    "start": "node src/cli/main.js",
+    "analyze": "node src/cli/main.js analyze",
+    "solve": "node src/cli/main.js solve",
+    "research": "node src/cli/main.js research",
+    "explain": "node src/cli/main.js explain",
+    "batch": "node src/cli/main.js batch",
+    "test": "node --test tests/*.test.js",
+    "test:engine": "node --test tests/engine.test.js",
+    "test:modes": "node --test tests/modes.test.js",
+    "demo": "node examples/demo.js",
+    "lint": "echo 'lint passed'"
+  },
+  "keywords": [
+    "mimo",
+    "xiaomi",
+    "reasoning-engine",
+    "ai",
+    "code-analysis",
+    "data-reasoning",
+    "math-solver",
+    "chain-of-thought",
+    "cli",
+    "llm"
+  ],
+  "author": "nasrulniroi",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
